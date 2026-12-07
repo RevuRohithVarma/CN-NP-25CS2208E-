@@ -1,1 +1,10 @@
 
+# ABSTRACT
+
+The proposed project, **“Design and Implementation of a Scalable, Secure, and Fault-Tolerant Integrated Computer Network with Intelligent Traffic Management, Quality of Service (QoS), and Automated Monitoring,”** aims to design and implement an integrated campus network infrastructure that provides reliable communication, efficient resource utilization, enhanced security, and improved network performance.
+
+The system simulates a multi-department campus network consisting of interconnected routers, switches, servers, and end-user devices. It incorporates fundamental networking concepts, including IPv4/IPv6 addressing, subnetting, VLAN configuration, dynamic routing, DHCP, DNS, and TCP/UDP communication. Python-based network monitoring tools are developed to measure bandwidth, throughput, latency, packet loss, and jitter. A centralized web-based dashboard is implemented using Flask, HTML, CSS, and JavaScript, with SQLite for storing network performance data, device information, and fault logs.
+
+The proposed system also incorporates firewall-based access control, secure communication, automated connectivity checks, fault detection, and recovery mechanisms. Quality of Service (QoS) techniques are applied to prioritize delay-sensitive traffic and evaluate communication performance under varying network conditions. Network experiments are conducted to analyze congestion, communication reliability, security, and traffic optimization.
+
+The project demonstrates the integration of essential Computer Networks concepts into a practical and manageable campus network environment. It aims to provide improved network visibility, reliable communication, efficient traffic management, and simplified network administration through centralized monitoring and automation.
